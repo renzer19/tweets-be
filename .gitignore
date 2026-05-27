@@ -1,0 +1,4 @@
+src/config/firebase.config.json
+
+dist/
+node_modules/
